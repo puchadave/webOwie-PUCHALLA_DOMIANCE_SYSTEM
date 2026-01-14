@@ -1,0 +1,84 @@
+/* PUCHALLA DOMINANCE SYSTEM – Global Branding CSS */
+
+:root {
+  --brand-gold: #FFD700;
+  --brand-amber: #F59E0B;
+  --brand-obsidian: #020617;
+  --brand-surface: #0F172A;
+  --brand-alert: #FF4500;
+  --brand-glass: rgba(15,23,42,0.7);
+}
+
+body {
+  background: var(--brand-obsidian);
+  color: #fff;
+  font-family: 'Inter', 'Roboto', Arial, sans-serif;
+}
+
+.bg-brand-gold { background-color: var(--brand-gold) !important; }
+.text-brand-gold { color: var(--brand-gold) !important; }
+.text-brand-obsidian { color: var(--brand-obsidian) !important; }
+.bg-brand-obsidian { background-color: var(--brand-obsidian) !important; }
+.bg-brand-surface { background-color: var(--brand-surface) !important; }
+.border-brand-gold { border-color: var(--brand-gold) !important; }
+
+/* Glass/Frosted Layer */
+.bg-brand-glass {
+  background: var(--brand-glass);
+  backdrop-filter: blur(8px);
+}
+
+/* Gold Glow for Buttons/Accents */
+.brand-glow {
+  box-shadow: 0 0 16px 2px rgba(255,215,0,0.25), 0 0 2px 1px #FFD700;
+}
+
+/* Alert/Warning */
+.text-brand-alert { color: var(--brand-alert) !important; }
+.bg-brand-alert { background-color: var(--brand-alert) !important; }
+
+/* Widget Card Styling */
+.widget-card {
+  background: linear-gradient(135deg, var(--brand-surface) 80%, var(--brand-gold) 100%);
+  border: 1.5px solid var(--brand-gold);
+  border-radius: 1rem;
+  box-shadow: 0 2px 24px 0 rgba(255,215,0,0.08);
+}
+
+/* Gold Accent for Headings */
+h1, h2, h3, h4, h5, h6 {
+  color: var(--brand-gold);
+  letter-spacing: 0.04em;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  background: var(--brand-surface);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--brand-gold);
+  border-radius: 8px;
+}
+
+/* LIZA Avatar Branding */
+.liza-avatar {
+  border: 2.5px solid var(--brand-gold);
+  box-shadow: 0 0 12px 2px rgba(255,215,0,0.25);
+  background: var(--brand-obsidian);
+}
+
+/* Brand Tag in Chat */
+.liza-brand-tag {
+  color: var(--brand-gold);
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  opacity: 0.7;
+  margin-top: 0.5rem;
+  text-align: center;
+}
+
+/* Ghost-Mode White-Labeling (dynamic override via JS) */
+body.ghost-mode {
+  --brand-gold: var(--ghost-primary, #3B82F6); /* Default: Blue, override per Tenant */
+}

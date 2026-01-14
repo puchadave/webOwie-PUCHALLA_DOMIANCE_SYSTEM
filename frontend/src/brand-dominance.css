@@ -1,0 +1,39 @@
+/* src/brand-dominance.css */
+:root {
+  --puchalla-gold: #FFD700;
+  --puchalla-gold-glow: rgba(255, 215, 0, 0.4);
+  --obsidian-deep: #020617;
+  --obsidian-surface: #0f172a;
+  --glass-border: rgba(255, 215, 0, 0.15);
+}
+
+body {
+  background-color: var(--obsidian-deep);
+  background-image: radial-gradient(circle at 50% -20%, rgba(255, 215, 0, 0.05) 0%, transparent 80%);
+  color: #e2e8f0;
+  font-family: 'Inter', sans-serif;
+}
+
+.rebrand-widget {
+  background: rgba(15, 23, 42, 0.6);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--glass-border);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.rebrand-widget:hover {
+  border-color: var(--puchalla-gold);
+  box-shadow: 0 0 25px rgba(255, 215, 0, 0.1);
+}
+
+.brand-text-gold {
+  color: var(--puchalla-gold);
+  text-shadow: 0 0 10px var(--puchalla-gold-glow);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: var(--obsidian-deep); }
+::-webkit-scrollbar-thumb { background: var(--puchalla-gold); border-radius: 10px; }

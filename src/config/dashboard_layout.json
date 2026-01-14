@@ -1,0 +1,123 @@
+{
+  "meta": {
+    "system_id": "WEBOWIE-LIZA-V1",
+    "version": "1.0.0",
+    "theme_mode": "dark_dominance",
+    "update_frequency_ms": 500
+  },
+  "grid_settings": {
+    "cols": 12,
+    "row_height": 100,
+    "compact_type": "vertical",
+    "draggable": true,
+    "resizable": true
+  },
+  "widgets": [
+    {
+      "id": "widget_lead_radar",
+      "type": "GEO_MAP_REALTIME",
+      "title": "GLOBAL LEAD RADAR",
+      "position": { "x": 0, "y": 0, "w": 8, "h": 4 },
+      "data_source": {
+        "endpoint": "/api/v1/crm/leads/geo",
+        "method": "WS",
+        "refresh_interval": "push"
+      },
+      "config": {
+        "color_scale": ["#334155", "#0ea5e9", "#ef4444"],
+        "pulse_effect": true,
+        "interaction": "open_dossier_on_click"
+      }
+    },
+    {
+      "id": "widget_roi_meter",
+      "type": "GAUGE_MULTI",
+      "title": "SYSTEM EFFICIENCY (ROI)",
+      "position": { "x": 8, "y": 0, "w": 4, "h": 2 },
+      "data_source": {
+        "endpoint": "/api/v1/aclc/roi",
+        "method": "GET",
+        "refresh_interval": 2000
+      },
+      "config": {
+        "min": 0,
+        "max": 500,
+        "zones": [
+          { "range": [0, 100], "color": "#ef4444", "label": "DRAIN" },
+          { "range": [100, 200], "color": "#f59e0b", "label": "STABLE" },
+          { "range": [200, 500], "color": "#10b981", "label": "DOMINANCE" }
+        ]
+      }
+    },
+    {
+      "id": "widget_ara_load",
+      "type": "LINE_CHART_SPARK",
+      "title": "INFRASTRUCTURE LOAD (ARA)",
+      "position": { "x": 8, "y": 2, "w": 4, "h": 2 },
+      "data_source": {
+        "endpoint": "/api/v1/ara/stats",
+        "method": "WS"
+      },
+      "config": {
+        "line_color": "#8b5cf6",
+        "show_area": true,
+        "alert_threshold": 90
+      }
+    },
+    {
+      "id": "widget_asde_stream",
+      "type": "ACTIVITY_FEED_LOG",
+      "title": "ASDE DOMINANCE STREAM",
+      "position": { "x": 0, "y": 4, "w": 6, "h": 3 },
+      "data_source": {
+        "endpoint": "/api/v1/asde/stream",
+        "method": "WS"
+      },
+      "config": {
+        "show_avatars": true,
+        "highlight_keywords": ["VIRAL", "CONVERSION", "HGB-ALERT"],
+        "actions": ["boost", "pause", "delete"]
+      }
+    },
+    {
+      "id": "widget_emti_signals",
+      "type": "LIST_RANKED",
+      "title": "MARKET TRIGGERS (EMTI)",
+      "position": { "x": 6, "y": 4, "w": 6, "h": 3 },
+      "data_source": {
+        "endpoint": "/api/v1/emti/signals",
+        "method": "GET",
+        "refresh_interval": 5000
+      },
+      "config": {
+        "rank_by": "impact_score",
+        "show_trend_icons": true
+      }
+    }
+    ,
+    {
+      "id": "widget_predator_stats",
+      "type": "CONVERSION_FUNNEL",
+      "title": "PREDATOR ENGINE PERFORMANCE",
+      "position": { "x": 0, "y": 8, "w": 4, "h": 4 },
+      "data_source": {
+        "endpoint": "/api/v1/mail/stats",
+        "method": "GET"
+      },
+      "config": {
+        "stages": ["Sent", "Opened", "Clicked", "Converted"],
+        "colors": ["#94a3b8", "#3b82f6", "#8b5cf6", "#10b981"]
+      }
+    }
+  ],
+  "floating_uplink": {
+    "enabled": true,
+    "position": "bottom-right",
+    "default_state": "minimized",
+    "hotkey": "Ctrl+Space"
+  },
+  "emergency_protocol": {
+    "dead_man_switch_active": true,
+    "lockout_redirect": "/lockdown"
+  }
+}

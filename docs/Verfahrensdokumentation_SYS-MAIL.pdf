@@ -1,0 +1,34 @@
+%PDF-1.4
+%Verfahrensdokumentation für SYS-MAIL (webOwie)
+%Erstellt am 2026-01-13
+
+1. Systemübersicht
+-----------------
+Das SYS-MAIL Modul (VAULT & PREDATOR) gewährleistet die rechtssichere, manipulationsgeschützte Archivierung und KI-basierte Marketing-Kommunikation gemäß BSI TR-03125, GoBD und HGB § 257.
+
+2. Technische Maßnahmen
+-----------------------
+- Journaling: Postfix BCC-Hook archiviert E-Mails vor Zustellung.
+- WORM-Speicher: MinIO Object Lock (Compliance Mode) verhindert Löschung/Änderung für 10 Jahre.
+- Hash-Chains: Jede E-Mail wird mit SHA-256 signiert und in Merkle Trees eingebunden.
+- DSGVO: Private Mails werden erkannt und separat behandelt.
+- Legal Hold: CRM-Flag steuert 30-Jahres-Sperre bei Rechtsstreit.
+
+3. Prozessablauf
+----------------
+- Eingang/Ausgang: E-Mails werden im Journal abgefangen.
+- Archivierung: SecureMailJournal Daemon prüft, klassifiziert und archiviert.
+- Indexierung: Metadaten werden in PostgreSQL gespeichert.
+- Zugriff: Nur berechtigte Nutzer können auf das Archiv zugreifen.
+
+4. Manipulationsschutz
+----------------------
+- Systemarchitektur verhindert nachträgliche Änderungen.
+- Audit-Log und Merkle-Hash-Ketten sichern Beweiswert.
+
+5. Compliance
+-------------
+- BSI TR-ESOR, GoBD, HGB § 257, DSGVO
+
+---
+Diese Verfahrensdokumentation ist als Draft für die Vorlage bei Betriebsprüfungen und Gerichtsverfahren zu verwenden.

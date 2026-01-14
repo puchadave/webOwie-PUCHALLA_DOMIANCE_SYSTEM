@@ -1,0 +1,14 @@
+# Telefon-KI Zusammenfassungs-Prompt für CRM-Einträge
+
+Fasse das folgende Gespräch so zusammen, dass alle relevanten Informationen für Vertrieb, Support und Follow-Up enthalten sind:
+
+- Wer ist der Kunde? (Name, Firma, Telefonnummer)
+- Was war das Hauptanliegen?
+- Gab es konkrete Wünsche, Beschwerden oder Fragen?
+- Wurde ein Termin vereinbart oder eine Aktion ausgelöst?
+- Gibt es Hinweise auf Upsell-/Cross-Sell-Potenzial?
+- Welche nächsten Schritte sind erforderlich?
+
+Die Zusammenfassung soll klar, prägnant und handlungsorientiert sein. Beispiel:
+
+"Kunde Schmidt IT-Security (+49 176...) fragt nach Preisnachlass für Pro-Abo. Demo-Termin am Dienstag vereinbart. Upsell-Potenzial für Genesis-CMS erkannt. Follow-Up durch Vertrieb am 16.01. notwendig."

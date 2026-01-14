@@ -1,0 +1,74 @@
+[
+  {
+    "service_id": "GENESIS_LANDINGPAGE",
+    "name": "Instant Landingpage",
+    "base_price": 249.00,
+    "currency": "EUR",
+    "billing_type": "ONE_TIME",
+    "meta": {
+      "compute_cost_estimate": 5.00,
+      "api_token_allowance": 10000,
+      "provisioning_script": "ara_deploy_landingpage_v1"
+    }
+  },
+  {
+    "service_id": "GENESIS_CORE_5P",
+    "name": "Business-Foundation (5 Pages)",
+    "base_price": 599.00,
+    "currency": "EUR",
+    "billing_type": "ONE_TIME",
+    "meta": {
+      "compute_cost_estimate": 15.00,
+      "api_token_allowance": 50000,
+      "provisioning_script": "ara_deploy_genesis_v1"
+    }
+  },
+  {
+    "service_id": "GENESIS_DOMINANCE",
+    "name": "Dominance-Ecosystem",
+    "base_price": 1299.00,
+    "currency": "EUR",
+    "billing_type": "ONE_TIME",
+    "meta": {
+      "compute_cost_estimate": 30.00,
+      "api_token_allowance": 120000,
+      "provisioning_script": "ara_deploy_dominance_v1"
+    }
+  },
+  {
+    "service_id": "KI_CONTENT_REFRESH",
+    "name": "KI-Content-Auto-Refresh",
+    "base_price": 49.00,
+    "currency": "EUR",
+    "billing_type": "MONTHLY",
+    "meta": {
+      "refresh_interval_days": 30
+    }
+  },
+  {
+    "service_id": "AB_CONVERSION_ATTACK",
+    "name": "A/B-Conversion-Attack",
+    "base_price": 79.00,
+    "currency": "EUR",
+    "billing_type": "MONTHLY",
+    "meta": {
+      "refresh_interval_days": 7
+    }
+  },
+  {
+    "service_id": "DYNAMIC_SEO_INJECTION",
+    "name": "Dynamic SEO-Injection",
+    "base_price": 0.50,
+    "currency": "EUR",
+    "billing_type": "PER_KEYWORD",
+    "meta": {}
+  },
+  {
+    "service_id": "AI_IMAGE_GENERATION",
+    "name": "AI-Image-Generation",
+    "base_price": 2.00,
+    "currency": "EUR",
+    "billing_type": "PER_IMAGE",
+    "meta": {}
+  }
+]

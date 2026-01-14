@@ -1,0 +1,15 @@
+@keyframes panic-flash {
+    0% { opacity: 1; background-color: rgba(255, 255, 255, 0.8); }
+    100% { opacity: 0; background-color: transparent; }
+}
+
+.emergency-flash {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: 9999;
+    pointer-events: none;
+    animation: panic-flash 0.5s ease-out forwards;
+}
